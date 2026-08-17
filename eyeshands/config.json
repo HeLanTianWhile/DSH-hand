@@ -1,0 +1,6 @@
+{
+  "provider": "qwen",
+  "base_url": "",
+  "model": "qwen-vl-max",
+  "api_key": ""
+}
